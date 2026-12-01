@@ -1,4 +1,4 @@
-[SKILL.md](https://github.com/user-attachments/files/35660753/SKILL.md)---
+---
 name: "neverlose-lua-api"
 description: "Write, review or debug Neverlose (CS2) Lua scripts: events, ui, render, entity, trace, cmd, insecure memory/ffi/hooks, plus the newer PascalCase API spec and its implementation status."
 ---
